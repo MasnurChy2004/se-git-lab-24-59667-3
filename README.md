@@ -1,7 +1,3 @@
-README.md
-
-
-
 **Project Name:** Library Management System
 
 
