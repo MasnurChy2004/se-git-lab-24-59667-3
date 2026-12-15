@@ -12,3 +12,17 @@
 
 \- User Login
 
+
+
+\## Task-01: Student Registration and Login
+
+
+
+\- Student registration using student ID.
+
+\- Student login using student ID and password.
+
+\- Validate student credentials.
+
+\- Display dashboard after successful login.
+
