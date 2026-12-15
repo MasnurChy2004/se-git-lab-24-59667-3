@@ -1,0 +1,16 @@
+Card Serial: Task-01
+
+Title: Student Registration and Login
+
+User Story:
+
+As a student,
+I want to register and log in using my student ID and password,
+So that I can access my library account.
+
+Acceptance Criteria:
+
+1. Students can register using their student ID.
+2. Students can log in using their student ID and password.
+3. Valid credentials open the dashboard.
+4. Invalid credentials display an error message.
