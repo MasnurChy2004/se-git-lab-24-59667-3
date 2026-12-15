@@ -1,0 +1,17 @@
+Card Serial: Task-02
+
+Title: Book Search
+
+User Story:
+
+As a student,
+I want to search for books by title, author, ISBN or category,
+So that I can easily find the books I need.
+
+Acceptance Criteria:
+
+1. Students can search using a book title.
+2. Students can search using an author name.
+3. Students can search using ISBN or category.
+4. Search results display book details and availability.
+5. A message appears when no matching book is found.
